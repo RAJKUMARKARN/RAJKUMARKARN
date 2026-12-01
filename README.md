@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="Rajkumar Karn animated terminal banner" />
+<img src="https://raw.githubusercontent.com/RAJKUMARKARN/RAJKUMARKARN/main/assets/banner.svg" width="100%" alt="Rajkumar Karn animated terminal banner" />
 
 <br/>
 
@@ -13,7 +13,7 @@
 
 ### 🎮 PLAYER ONE HAS ENTERED THE GAME
 
-<img src="./assets/player-card.svg" width="85%" alt="Rajkumar RPG player card" />
+<img src="https://raw.githubusercontent.com/RAJKUMARKARN/RAJKUMARKARN/main/assets/player-card.svg" width="85%" alt="Rajkumar RPG player card" />
 
 </div>
 
