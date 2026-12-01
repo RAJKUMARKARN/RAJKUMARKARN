@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/RAJKUMARKARN/RAJKUMARKARN/main/assets/banner.svg" width="100%" alt="Rajkumar Karn animated terminal banner" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=2,12,18,24&height=260&section=header&text=RAJKUMAR%20KARN&fontSize=62&fontColor=ffffff&fontAlignY=42&desc=Full%20Stack%20%E2%80%A2%20Mobile%20%E2%80%A2%20Real-Time%20%E2%80%A2%20Web3&descSize=20&descAlignY=64&animation=twinkling" width="100%" alt="Rajkumar Karn header" />
+
+<img src="https://readme-typing-svg.vercel.app?font=Fira+Code&weight=600&size=22&pause=1000&color=14F195&center=true&vCenter=true&width=800&lines=%24+whoami+%E2%86%92+Rajkumar+Karn;%F0%9F%92%BB+SDE+%40+CWY;%F0%9F%9A%80+Full+Stack+Developer;%F0%9F%93%B1+React+Native+%26+Expo;%E2%9B%93%EF%B8%8F+Solana+%7C+Web3;%F0%9F%94%A5+Always+Building+Something+New" alt="Typing SVG" />
 
 <br/>
 
@@ -11,11 +13,36 @@
 
 <br/><br/>
 
+<img src="https://img.shields.io/badge/☕_Powered_by-Chai_&_Code-8B4513?style=for-the-badge" alt="chai" />
+<img src="https://img.shields.io/badge/🚀_Status-Shipping_Features-2ea44f?style=for-the-badge" alt="shipping" />
+<img src="https://img.shields.io/badge/⛓️_Web3-Solana_Curious-9945FF?style=for-the-badge" alt="solana" />
+
+<br/><br/>
+
+<img src="https://raw.githubusercontent.com/TheDudeThatCode/TheDudeThatCode/master/Assets/Developer.gif" width="240" alt="Developer Animation" />
+
 ### 🎮 PLAYER ONE HAS ENTERED THE GAME
 
-<img src="https://raw.githubusercontent.com/RAJKUMARKARN/RAJKUMARKARN/main/assets/player-card.svg" width="85%" alt="Rajkumar RPG player card" />
-
 </div>
+
+```text
+╔════════════════════════════════════════════════╗
+║  PLAYER : RAJKUMAR KARN                        ║
+║  CLASS  : Software Development Engineer        ║
+║  GUILD  : CWY                                  ║
+║  STATUS : ONLINE  (LVL ∞)                      ║
+╠════════════════════════════════════════════════╣
+║  FRONTEND   █████████░  90                     ║
+║  BACKEND    █████████░  90                     ║
+║  MOBILE     █████████░  90                     ║
+║  REAL-TIME  ████████░░  80                     ║
+║  WEB3       ██████░░░░  60                     ║
+║  DEVOPS     ██████░░░░  60                     ║
+║  MANA       ████████░░  80   (chai)             ║
+╚════════════════════════════════════════════════╝
+```
+
+<sub>* stats are self-rated, still leveling up</sub>
 
 ---
 
